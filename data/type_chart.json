@@ -1,0 +1,9 @@
+{
+	"types": ["fire", "nature", "electric", "earth"],
+	"chart": {
+		"fire": { "fire": 1.0, "nature": 1.5, "electric": 1.0, "earth": 0.67 },
+		"nature": { "fire": 0.67, "nature": 1.0, "electric": 1.0, "earth": 1.5 },
+		"electric": { "fire": 1.0, "nature": 0.67, "electric": 0.67, "earth": 1.5 },
+		"earth": { "fire": 1.5, "nature": 0.67, "electric": 0.67, "earth": 1.0 }
+	}
+}

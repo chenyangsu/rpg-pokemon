@@ -1,0 +1,32 @@
+{
+	"items": [
+		{
+			"id": "capture_orb",
+			"name": "Capture Orb",
+			"description": "A sphere that may catch a wild creature.",
+			"category": "capture",
+			"capture_modifier": 1.0
+		},
+		{
+			"id": "super_orb",
+			"name": "Super Orb",
+			"description": "A better sphere for catching creatures.",
+			"category": "capture",
+			"capture_modifier": 1.5
+		},
+		{
+			"id": "potion",
+			"name": "Potion",
+			"description": "Restores 20 HP for one creature.",
+			"category": "healing",
+			"heal_amount": 20
+		},
+		{
+			"id": "super_potion",
+			"name": "Super Potion",
+			"description": "Restores 50 HP for one creature.",
+			"category": "healing",
+			"heal_amount": 50
+		}
+	]
+}

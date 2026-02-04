@@ -1,0 +1,52 @@
+{
+	"creatures": [
+		{
+			"id": "ember_fox",
+			"name": "Ember Fox",
+			"types": ["fire"],
+			"base_hp": 35,
+			"base_attack": 45,
+			"base_defense": 30,
+			"base_speed": 42,
+			"capture_rate": 220,
+			"moves": ["scratch", "ember", "tail_whip", "growl"],
+			"evolution": null
+		},
+		{
+			"id": "leaf_bunny",
+			"name": "Leaf Bunny",
+			"types": ["nature"],
+			"base_hp": 38,
+			"base_attack": 35,
+			"base_defense": 38,
+			"base_speed": 40,
+			"capture_rate": 200,
+			"moves": ["tackle", "vine_whip", "growl", "synthesis"],
+			"evolution": null
+		},
+		{
+			"id": "spark_mouse",
+			"name": "Spark Mouse",
+			"types": ["electric"],
+			"base_hp": 32,
+			"base_attack": 48,
+			"base_defense": 28,
+			"base_speed": 55,
+			"capture_rate": 180,
+			"moves": ["tackle", "thunder_shock", "tail_whip", "quick_attack"],
+			"evolution": null
+		},
+		{
+			"id": "stone_turtle",
+			"name": "Stone Turtle",
+			"types": ["earth"],
+			"base_hp": 44,
+			"base_attack": 38,
+			"base_defense": 50,
+			"base_speed": 22,
+			"capture_rate": 160,
+			"moves": ["tackle", "rock_throw", "harden", "withdraw"],
+			"evolution": null
+		}
+	]
+}

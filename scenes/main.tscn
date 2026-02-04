@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://b2bxg1v2scd0d"]
+
+[ext_resource type="Script" uid="uid://c11avbvhgbcy" path="res://scripts/main.gd" id="1_main"]
+[ext_resource type="PackedScene" path="res://ui/main_menu.tscn" id="2_menu"]
+
+[node name="Main" type="Control" unique_id=1506256850]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_main")
+
+[node name="MainMenu" parent="." unique_id=969024982 instance=ExtResource("2_menu")]
+layout_mode = 1
+grow_horizontal = 2
+grow_vertical = 2

@@ -1,0 +1,21 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/npc.gd" id="1_npc"]
+[ext_resource type="Texture2D" path="res://art/npc.png" id="2_tex"]
+
+[sub_resource type="RectangleShape2D" id="NpcRect"]
+size = Vector2(12, 16)
+
+[node name="NPC" type="StaticBody2D" groups=["npc"]]
+collision_layer = 1
+collision_mask = 0
+script = ExtResource("1_npc")
+dialogue_lines = Array[String](["Hello, traveler!", "The grass ahead has wild creatures.", "Good luck!"])
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 8)
+shape = SubResource("NpcRect")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(0, 8)
+texture = ExtResource("2_tex")
